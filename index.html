@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Notes</title>
+        <link rel="stylesheet" href="style.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Delius&family=Micro+5&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <!-- HEADER  -->
+        <header class="header">
+            <p class="headTitle">Notes!</p>
+        </header>
+        <!-- TOOLBAR  -->
+        <div class="toolBar">
+            <div class="counterDiv">
+                <p class="notesCounter">Current notes: 0</p>
+            </div>
+            <button onclick="popUp();" class="addNotes">+</button>
+            <button onclick="clear2();" class="clearButton">Clear</button>
+        </div>
+        <!-- POPUP  -->
+        <div class="popup">
+            <p style="font-size: 26px">Create a new note</p>
+            <p style="font-size: 20px; margin-top: 16px;">Title</p>
+            <input class="titleBar">
+            <p style="font-size: 20px; margin-top: 16px;">Content</p>
+            <textarea class="textBar"></textarea>
+            <button onclick="createNote();" class="createButton">Create</button>
+            <button onclick="exit();" class="exit">X</button>
+        </div>
+        <!-- NOTE  -->
+         <div class="gridNote">
+         </div>
+         <!-- NOTE POP UP  -->
+        <div class="popupNote">
+            <button onclick="exitNote();" class="exit">X</button>
+            <p class="noteTitle">a</p>
+            <p class="noteText">a</p>
+        </div>
+        <!-- SCRIPT  -->
+        <script src="script.js"></script>
+    </body>
+</html>
